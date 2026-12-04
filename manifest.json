@@ -1,0 +1,23 @@
+{
+  "name": "Rise Daily Prayers",
+  "short_name": "Rise Daily",
+  "description": "Daily prayers to rise, pray and shine every morning.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFF8E7",
+  "theme_color": "#FF9E2C",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
