@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RISE DAILY - Prayers</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0b1533;color:#fff;padding-bottom:30px}
+.top{background:linear-gradient(90deg,#4a00ff,#ff2e88,#ff9a00);padding:42px 16px 22px;text-align:center;border-radius:0 0 26px 26px}
+.top h1{font-size:40px;letter-spacing:3px;padding-top:8px}
+.top p{font-size:11px;letter-spacing:1px;color:#ffd700;font-weight:800;margin-top:6px}
+.hero{margin:14px;border-radius:18px;overflow:hidden;position:relative;height:210px}
+.hero img{width:100%;height:100%;object-fit:cover}
+.hero div{position:absolute;left:0;right:0;bottom:0;padding:16px;background:linear-gradient(transparent,rgba(0,0,0,.85))}
+.hero b{color:#ffd700;font-size:21px}
+.hero p{font-size:12px;opacity:.9;margin-top:4px}
+.card{background:#fff;color:#222;margin:14px;border-radius:16px;padding:16px}
+.card small{color:#ff2e88;font-weight:800;font-size:11px}
+.card h2{font-size:20px;margin:6px 0}
+.card p{font-size:14px;line-height:1.6;color:#444}
+.btn{width:100%;border:0;padding:14px;border-radius:12px;font-weight:900;cursor:pointer;margin-top:10px;font-size:14px}
+.pink{background:#ff2e88;color:#fff}
+.black{background:#111;color:#fff}
+.yellow{background:linear-gradient(90deg,#ffd700,#ff8a00);color:#111}
+.blue{background:#1877F2;color:#fff}
+.tiktokBtn{background:#000;color:#fff;border:1px solid #fff}
+.social{padding:0 14px;display:grid;gap:10px}
+.social a{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px;border-radius:12px;text-decoration:none;font-weight:900;font-size:14px}
+.social svg{width:20px;height:20px;fill:#fff}
+h3.sec{padding:6px 14px;font-size:18px}
+.grid{padding:0 14px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.book{background:#fff;color:#222;border-radius:14px;overflow:hidden;cursor:pointer}
+.book img{width:100%;height:120px;object-fit:cover;display:block}
+.book .in{padding:10px}
+.book b{font-size:13px;line-height:1.3;display:block}
+.book small{font-size:9px;color:#888;font-weight:800}
+.book p{font-size:11px;color:#555;line-height:1.5;margin:6px 0}
+.book button{width:100%;border:0;background:#0b1533;color:#ffd700;padding:9px;border-radius:9px;font-weight:800;font-size:11px;cursor:pointer}
+#manuals{display:none;padding:10px 0}
+#reader{display:none;margin:14px;background:#fff;color:#222;border-radius:16px;padding:18px}
+#reader h2{font-size:21px;color:#0b1533}
+#reader p{line-height:1.8;margin-top:12px;font-size:15px}
+#reader img{width:100%;height:190px;object-fit:cover;border-radius:12px}
+footer{text-align:center;font-size:11px;opacity:.7;padding:14px;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="top">
+<h1>RISE DAILY</h1>
+<p>RISE DAILY • GROW DAILY • WITH GOD</p>
+</div>
+
+<div id="home">
+<div class="hero">
+<img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800&q=80" alt="Sunrise morning prayer">
+<div><b id="heroTitle">From Glory To Glory</b><br><p id="heroSub">You will keep in perfect peace — Isaiah 26:3</p></div>
+</div>
+
+<div class="card">
+<small id="dailyDate">PRAYER OF THE DAY</small>
+<h2 id="dailyTitle">Prayer for Peace</h2>
+<p id="dailyText">Father, calm my mind. Remove worry and fear. Fill me with peace that passes understanding. Amen.</p>
+<button class="btn pink" onclick="speakDaily()">PLAY DAILY PRAYER — LET APP PRAY FOR YOU</button>
+<button class="btn black" onclick="stopPrayer()">STOP</button>
+</div>
+
+<button class="btn yellow" style="margin:0 14px;width:calc(100% - 28px)" onclick="showManuals()">OPEN PRAYER MANUALS — SEE ALL 20 BOOKS</button>
+
+<div class="social" style="margin-top:14px">
+<a class="blue" href="https://www.facebook.com/share/1EK9uwFCYG/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.7 4.53-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.89v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.09 24 18.1 24 12.07z"/></svg> Follow Us on Facebook</a>
+<a class="tiktokBtn" href="https://www.tiktok.com/@vib96032" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg> Follow Us on TikTok — @vib96032</a>
+</div>
+
+<h3 class="sec">Popular Manuals</h3>
+<div class="grid" id="popular"></div>
+</div>
+
+<div id="manuals">
+<div style="padding:0 14px"><button onclick="showHome()" style="background:none;border:0;color:#ffd700;font-weight:900;cursor:pointer">← Back to Home</button>
+<h2 style="font-size:24px;margin:8px 0">Prayer Manuals — <span style="color:#ffd700">20 Books</span></h2>
+<p style="font-size:12px;opacity:.8">Tap any book to read + listen to full prayer.</p></div>
+<div class="grid" id="allBooks" style="margin-top:12px"></div>
+<div class="social" style="margin-top:16px">
+<a class="blue" href="https://www.facebook.com/share/1EK9uwFCYG/" target="_blank" rel="noopener">Follow Us on Facebook</a>
+<a class="tiktokBtn" href="https://www.tiktok.com/@vib96032" target="_blank" rel="noopener">Follow Us on TikTok — @vib96032</a>
+</div>
+</div>
+
+<div id="reader">
+<button onclick="goBackFromReader()" style="background:#eee;border:0;padding:10px 16px;border-radius:20px;font-weight:800;cursor:pointer">← Back</button>
+<img id="rImg" src="" alt="Prayer image">
+<h2 id="rTitle" style="margin-top:12px"></h2>
+<p id="rText"></p>
+<button class="btn pink" onclick="speakCurrent()">READ + LISTEN — PRAYER WILL PRAY BY ITSELF</button>
+<button class="btn black" onclick="stopPrayer()">STOP</button>
+</div>
+<footer>RISE DAILY © 2026 | Rise Daily every morning<br>TikTok: @vib96032 • Facebook: RISE DAILY</footer>
+<script>
+const dailyPrayers=[
+{title:"Prayer for Peace",text:"Father, calm my mind. Remove worry and fear. Fill me with peace that passes understanding. Today I will not fear. God is with me. Amen.",hero:"From Glory To Glory",sub:"You will keep in perfect peace — Isaiah 26:3"},
+{title:"Prayer for Favour",text:"Lord, today favour will locate me. Doors will open. Helpers will remember me. I will receive good news before this day ends. Amen.",hero:"Favour Will Locate You",sub:"Favour surrounds you like a shield — Psalm 5:12"},
+{title:"Prayer for Money",text:"Father, You are my Provider. Let money locate me today from expected and unexpected places. Bless the work of my hands. I will not lack. Amen.",hero:"Money Is Coming",sub:"My God shall supply all my needs — Philippians 4:19"},
+{title:"Prayer for Breakthrough",text:"Lord, break every wall blocking me. Open doors that have been closed. This week my story will change. My breakthrough is now. Amen.",hero:"Your Breakthrough Is Now",sub:"God will make a way — Isaiah 43:19"},
+{title:"Prayer for Healing",text:"Lord Jesus, heal my body. Remove pain, sickness and weakness. By Your stripes I am healed. I will live and testify. Amen.",hero:"You Are Healed",sub:"By His stripes we are healed — Isaiah 53:5"},
+{title:"Prayer for Protection",text:"Father, protect me today. Protect my family, my journey and my home. No weapon formed against me shall prosper. Amen.",hero:"You Are Covered",sub:"No weapon formed against you shall prosper — Isaiah 54:17"},
+{title:"Prayer for New Week",text:"Father, thank You for a new week. This week will bring good news, open doors and testimonies. I will rise and shine. Amen.",hero:"New Week, New Glory",sub:"This is the day the Lord has made — Psalm 118:24"}
+];
+const d=new Date();
+const today=dailyPrayers[d.getDay()];
+document.getElementById('dailyTitle').innerText=today.title;
+document.getElementById('dailyText').innerText=today.text;
+document.getElementById('heroTitle').innerText=today.hero;
+document.getElementById('heroSub').innerText=today.sub;
+document.getElementById('dailyDate').innerText="PRAYER OF THE DAY — "+d.toDateString();
+
+const books=[
+{title:"Morning Breakthrough",cat:"MORNING MANUAL • BOOK 1 OF 20",desc:"This morning manual is for anyone who wants to start the day with power, favour and open doors. Pray it every morning before you go out, before you touch your phone, before you start work. God will order your steps today.",img:"https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600&q=80",text:"Father, thank You for this morning. Thank You for waking me up. Today I rise with power, favour and grace. Open doors for me today. Give me favour before helpers, before bosses, before customers. Let today bring good news, money, and breakthrough. Remove delay, remove shame, remove bad news. Today I will not cry, I will smile. Today is my day of testimony. In Jesus name, Amen."},
+{title:"Night Protection & Peace",cat:"NIGHT MANUAL • BOOK 2 OF 20",desc:"Pray this before you sleep. God will guard your house, your children and your dreams tonight. If you have fear at night, bad dreams, or you cannot sleep, this prayer will give you peace and cover you till morning.",img:"https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600&q=80",text:"Father, as I sleep tonight, protect me. Cover my house, my children and my dreams with Your blood. Remove bad dreams, fear, and night attacks. Give me sweet sleep and fresh strength. I will wake up tomorrow with good news. My night is safe, my morning is blessed. In Jesus name, Amen."},
+{title:"Healing & Restoration",cat:"HEALING MANUAL • BOOK 3 OF 20",desc:"For sickness, pain, tiredness, heartbreak and emotional wounds. If your body is weak, if your heart is broken, if you have been crying, God is still healing today. Pray this with faith and believe you are healed.",img:"https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&q=80",text:"Lord Jesus, You are my Healer. Touch my body and my heart today. Heal every sickness, every pain, every disease, every wound. Restore my strength, restore my joy, restore my health. By Your stripes I am healed. I will not die, I will live to testify. My body is the temple of God, sickness has no place. In Jesus name, Amen."},
+{title:"Success, Money & Job",cat:"SUCCESS MANUAL • BOOK 4 OF 20",desc:"For business people, workers, job seekers and hustlers. This is the MONEY prayer. Pray for job, promotion, salary increase, customers, contracts and open doors. God will bless the work of your hands and your money will increase.",img:"https://images.unsplash.com/photo-1553729459-efe14ef6055d?w=600&q=80",text:"Father, bless my work, my business and my job. Bring customers, promotion, salary increase and new contracts. Let money locate me from expected and unexpected places. Give me wisdom to manage money well, to save, to invest and to grow. My CV will be remembered for good. My business will grow. I will not lack, I will succeed and I will lend to nations. In Jesus name, Amen."},
+{title:"Family & Marriage",cat:"FAMILY MANUAL • BOOK 5 OF 20",desc:"For husband, wife, children, parents and home. Pray for love, unity, peace and protection in your family. If there is quarrel in your home, if love is going down, this prayer will restore peace and bring your family together again.",img:"https://images.unsplash.com/photo-1511895426328-dc8714191300?w=600&q=80",text:"Father, bless my family and my marriage. Let love, peace, understanding and unity fill my home. Remove quarrel, misunderstanding, anger and third party. Make husband and wife love each other more. Cover my children. Our home will be peaceful, our family will rise, and good news will not stop in my family. In Jesus name, Amen."},
+{title:"Breakthrough & Open Doors",cat:"BREAKTHROUGH MANUAL • BOOK 6 OF 20",desc:"When everything seems blocked, pray this for open doors, visa, admission, job, contract and new opportunities. If you have been trying for years and nothing is working, this is your breakthrough prayer. God will make a way.",img:"https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&q=80",text:"Lord, I need a breakthrough. Break every wall blocking my progress. Open doors that have been closed for years. Let helpers locate me. What was hard will become easy. Visa, admission, job, contract, and opportunity will come. This week my story will change. My breakthrough is now. In Jesus name, Amen."},
+{title:"Peace of Mind & No Fear",cat:"PEACE MANUAL • BOOK 7 OF 20",desc:"For anxiety, overthinking, fear, depression and sleepless mind. If your mind is heavy, if you are thinking too much, if fear is worrying you, God will give you peace. Pray this and sleep in peace.",img:"https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&q=80",text:"Father, remove anxiety, fear, overthinking and depression from my mind. Fill me with peace that passes understanding. Give me a calm heart and sound sleep. I will not fear, because God is with me. My mind is sound, my heart is at peace. In Jesus name, Amen."},
+{title:"New Month Blessings",cat:"NEW MONTH MANUAL • BOOK 8 OF 20",desc:"Pray this on 1st of every month. New month, new blessings, new testimony. Declare that this month will be better than last month. No bad news, no loss, only favour, money and celebration this month.",img:"https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&q=80",text:"Father, thank You for a new month. This month will bring new blessings, new favour, new money, new testimony and new celebration. No bad news this month, no loss, no shame. This month I will rise. My month is blessed. In Jesus name, Amen."},
+{title:"Prayer for Children",cat:"CHILDREN MANUAL • BOOK 9 OF 20",desc:"For mothers and fathers praying for their children — protection, wisdom, success and godly future. Pray for your children in school, at home and on the road. Their future is bright and they will make you proud.",img:"https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?w=600&q=80",text:"Father, I commit my children into Your hands. Protect them at home, in school and on the road. Give them wisdom, good health, good friends and good teachers. Let them grow in favour with God and men. No sickness, no accident, no bad influence will touch them. Their future is bright. They will be great, they will be leaders, they will make me proud. In Jesus name, Amen."},
+{title:"Prayer for Single & Marriage Partner",cat:"MARRIAGE MANUAL • BOOK 10 OF 20",desc:"For singles waiting for Godly husband or wife. Pray for right partner, not wrong partner. If you have been disappointed in love, God has a better plan. Your marriage will come on time and it will be blessed.",img:"https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80",text:"Father, prepare my marriage partner for me. Connect me to the right person at the right time. Remove wrong relationships, disappointment and delay. My marriage will be blessed, my home will be peaceful, and I will marry my God-given partner. In Jesus name, Amen."},
+{title:"Prayer for Business Owners",cat:"BUSINESS MANUAL • BOOK 11 OF 20",desc:"For shop owners, online vendors, entrepreneurs. Pray for sales, customers and growth. If your business is slow, if customers are not coming, if profit is going down, this prayer will bring customers and increase your business.",img:"https://images.unsplash.com/photo-1556740738-b6a63e27c4df?w=600&q=80",text:"Lord, bless my business. Bring customers from north, south, east and west. Let my shop, my online business and my brand be known for excellence. Give me new ideas, good workers and honest helpers. Remove losses, bad debt and attacks. Money will flow, profit will increase, my business will not die, it will grow. In Jesus name, Amen."},
+{title:"Prayer for Students & Exams",cat:"STUDENTS MANUAL • BOOK 12 OF 20",desc:"For students, WAEC, JAMB, university, exams and results. You will not fail. Pray this before you study and before you enter exam hall. God will give you wisdom, memory and excellent results.",img:"https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80",text:"Lord, give me wisdom, understanding and a sharp memory. Help me to study, to understand and to pass my exams excellently. Remove fear, confusion and failure. Let my results surprise everyone. I will graduate, I will succeed, my certificate will open doors. I am the head and not the tail. In Jesus name, Amen."},
+{title:"Prayer Against Enemies & Evil",cat:"PROTECTION MANUAL • BOOK 13 OF 20",desc:"When people are fighting you, jealous of you, or planning evil against you, God will fight for you. Pray this for protection from enemies, jealousy, witchcraft and evil plans. No weapon formed against you shall prosper.",img:"https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80",text:"Father, fight my battles. Protect me from enemies, jealousy, and evil plans. No weapon formed against me shall prosper. Every tongue that rises against me in judgment, God will condemn. I am covered, I am protected, I will be victorious. God will fight for me. In Jesus name, Amen."},
+{title:"Prayer for Forgiveness & New Start",cat:"NEW START MANUAL • BOOK 14 OF 20",desc:"For anyone that wants to start again, drop past mistakes and walk fresh with God. If you have done wrong, if your past is worrying you, God will forgive you and give you a new beginning.",img:"https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&q=80",text:"Father, forgive me. Wash me clean. Help me to start again. Remove shame, guilt and past mistakes. Give me a fresh start and a new life in You. My past will not stop my future. I am forgiven, I am free, I am new. In Jesus name, Amen."},
+{title:"Prayer for Travel & Journey",cat:"TRAVEL MANUAL • BOOK 15 OF 20",desc:"Before you travel, go to market, go to work, or go on road. God will keep you. Pray this for journey mercy, safe road, safe driver and safe return. You will go in peace and come back in peace.",img:"https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=600&q=80",text:"Father, cover my journey. Go before me, clear the road, protect the driver and the vehicle. No accident, no delay, no robbery, no evil on the way. I will reach my destination safely and return safely. My journey is blessed. In Jesus name, Amen."},
+{title:"Prayer for Pregnant Women & Safe Delivery",cat:"MOTHER MANUAL • BOOK 16 OF 20",desc:"For pregnant mothers and expecting families. Pray for safe pregnancy and safe delivery. God will carry mother and baby safely through all nine months. Delivery will be safe, joyful and blessed.",img:"https://images.unsplash.com/photo-1493894473891-10fc1e5dbd22?w=600&q=80",text:"Father, thank You for this precious life. I pray for every pregnant woman. Carry her safely through all nine months. Protect mother and baby. No miscarriage, no complication, no fear. Give strength, good health and peace. Delivery will be safe and joyful. Mother and baby will be healthy, strong and blessed. In Jesus name, Amen."},
+{title:"Prayer for Job Seekers",cat:"JOB MANUAL • BOOK 17 OF 20",desc:"For graduates and anyone looking for job, work or opportunity. Your CV will be picked. Pray this for favour in interviews, for open doors, and for a good job that will change your life.",img:"https://images.unsplash.com/photo-1521791136064-7986c2920216?w=600&q=80",text:"Lord, open a good job for me. Let my CV be picked and remembered for good. Give me favour before interviewers, before bosses, before helpers. Promote me where I have been overlooked. My job is coming. I will work, I will earn, I will succeed. In Jesus name, Amen."},
+{title:"Prayer for Thanksgiving & Gratitude",cat:"THANKSGIVING MANUAL • BOOK 18 OF 20",desc:"When God has blessed you, or you just want to thank Him for life, health and family. Thanksgiving opens more doors. Thank God today and your testimony will increase.",img:"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80",text:"Father, thank You for life, for health, for family, for provision, for protection. Thank You for all You have done. Thank You for yesterday, today and tomorrow. My mouth will be full of praise. My testimony is coming. What God has done for me is great. In Jesus name, Amen."},
+{title:"Prayer for Leaders & Pastors",cat:"LEADERS MANUAL • BOOK 19 OF 20",desc:"For pastors, leaders, bosses, parents and anyone leading others. Pray for strength, wisdom and anointing for your pastor and leaders. God will bless them and increase their work.",img:"https://images.unsplash.com/photo-1477672680933-0287a151330e?w=600&q=80",text:"Lord, bless our pastors, leaders and men of God. Strengthen them, protect their families, increase their anointing and wisdom. Provide for them, cover them, keep them from temptation. Their ministry will grow, souls will be saved, lives will be changed. In Jesus name, Amen."},
+{title:"Prayer for Nigeria & The World",cat:"NATION MANUAL • BOOK 20 OF 20",desc:"For our country, our community and the world. Pray for peace, good leaders and progress. Nigeria will rise again. Pray for jobs, light, good roads, good economy and peace in every state.",img:"https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=600&q=80",text:"Father, heal Nigeria and the world. Bring peace to every state, every town and every village. Bless our leaders with wisdom to lead well. Stop violence, kidnapping and corruption. Let Nigeria rise again. Let jobs, light, good roads and good economy come. Nigeria will be great. Our children will enjoy this land. In Jesus name, Amen."}
+];let currentText=today.text;
+function bookHTML(b,i){
+return '<div class="book" onclick="openBook('+i+')"><img src="'+b.img+'" alt="'+b.title+'"><div class="in"><b>'+b.title+'</b><br><small>'+b.cat+' • TALKING</small><p>'+b.desc+'</p><button>READ + LISTEN</button></div></div>';
+}
+document.getElementById('allBooks').innerHTML=books.map((b,i)=>bookHTML(b,i)).join('');
+document.getElementById('popular').innerHTML=books.slice(0,6).map((b,i)=>bookHTML(b,i)).join('');
+function showManuals(){stopPrayer();document.getElementById('home').style.display='none';document.getElementById('manuals').style.display='block';document.getElementById('reader').style.display='none';window.scrollTo(0,0);}
+function showHome(){stopPrayer();document.getElementById('home').style.display='block';document.getElementById('manuals').style.display='none';document.getElementById('reader').style.display='none';window.scrollTo(0,0);}
+function openBook(i){
+currentText=books[i].text;
+document.getElementById('home').style.display='none';
+document.getElementById('manuals').style.display='none';
+document.getElementById('reader').style.display='block';
+document.getElementById('rTitle').innerText=books[i].title;
+document.getElementById('rText').innerText=books[i].text;
+document.getElementById('rImg').src=books[i].img;
+window.scrollTo(0,0);
+}
+function goBackFromReader(){stopPrayer();document.getElementById('reader').style.display='none';document.getElementById('manuals').style.display='block';}
+function speakDaily(){stopPrayer();let u=new SpeechSynthesisUtterance(today.text);u.rate=0.9;u.lang='en-NG';speechSynthesis.speak(u);}
+function speakCurrent(){stopPrayer();let u=new SpeechSynthesisUtterance(currentText);u.rate=0.9;u.lang='en-NG';speechSynthesis.speak(u);}
+function stopPrayer(){speechSynthesis.cancel();}
+</script>
+</body>
+</html>
