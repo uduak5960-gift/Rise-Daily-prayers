@@ -1,5 +1,6 @@
 {
   "name": "Rise Daily with God"
+  "id": "/rise-v2/",
   "short_name": "Rise Daily",
   "description": "Daily prayers to rise, pray and shine every morning.",
   "start_url": "./index.html?v=2"
