@@ -1,9 +1,9 @@
 {
-  "name": "Rise Daily with God"
-  "id": "/rise-v2/",
+  "name": "Rise Daily with Prayers"
+  "id": "/rise-v3/",
   "short_name": "Rise Daily",
   "description": "Daily prayers to rise, pray and shine every morning.",
-  "start_url": "./index.html?v=2"
+  "start_url": "./index.html?v=3"
   "display": "standalone",
   "background_color": "#FFF8E7",
   "theme_color": "#FF9E2C",
